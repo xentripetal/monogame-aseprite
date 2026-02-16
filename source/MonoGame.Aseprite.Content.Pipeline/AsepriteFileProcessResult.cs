@@ -4,4 +4,4 @@
 
 namespace MonoGame.Aseprite.Content.Pipeline;
 
-internal record AsepriteFileProcessResult(string Name, bool PremultiplyAlpha, byte[] Data);
+public record AsepriteFileProcessResult(string Name, bool PremultiplyAlpha, byte[] Data);

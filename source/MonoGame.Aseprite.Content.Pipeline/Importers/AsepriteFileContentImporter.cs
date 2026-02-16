@@ -9,7 +9,7 @@ using MonoGame.Aseprite.Content.Pipeline.Processors;
 namespace MonoGame.Aseprite.Content.Pipeline.Importers;
 
 [ContentImporter(".ase", ".aseprite", DisplayName = "Aseprite File Importer - MonoGame.Aseprite", DefaultProcessor = nameof(AsepriteFileContentProcessor))]
-internal class AsepriteFileContentImporter : ContentImporter<AsepriteFileImportResult>
+public class AsepriteFileContentImporter : ContentImporter<AsepriteFileImportResult>
 {
     public override AsepriteFileImportResult Import(string path, ContentImporterContext context)
     {

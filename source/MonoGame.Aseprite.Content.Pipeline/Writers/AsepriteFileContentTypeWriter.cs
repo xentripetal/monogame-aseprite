@@ -8,7 +8,7 @@ using Microsoft.Xna.Framework.Content.Pipeline.Serialization.Compiler;
 namespace MonoGame.Aseprite.Content.Pipeline.Writers;
 
 [ContentTypeWriter]
-internal sealed class AsepriteFileContentTypeWriter : ContentTypeWriter<AsepriteFileProcessResult>
+public sealed class AsepriteFileContentTypeWriter : ContentTypeWriter<AsepriteFileProcessResult>
 {
     protected override void Write(ContentWriter writer, AsepriteFileProcessResult content)
     {

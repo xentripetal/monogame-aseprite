@@ -1,33 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project>
-
-    <!-- Set the project category used by the root Directory.Build.props -->
     <PropertyGroup>
-        <ProjectCategory>source</ProjectCategory>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
     </PropertyGroup>
-
-    <!-- We're a library, always generate a documentation file -->
-    <!-- (suck it prime) -->
-    <PropertyGroup>
-        <GenerateDocumentationFile>true</GenerateDocumentationFile>
-    </PropertyGroup>
-
-    <!-- Common NuGet Package Settings -->
-    <PropertyGroup>
-        <Copyright>Copyright © 2024 Christopher Whitley</Copyright>
-        <Authors>Christopher Whitley and contributors</Authors>
-        <Company>Aristurtle</Company>
-        <PackageProjectUrl>https://github.com/AristurtleDev/monogame-aseprite</PackageProjectUrl>
-        <PackageIcon>nuget-icon.png</PackageIcon>
-        <PackageReadmeFile>README.md</PackageReadmeFile>
-        <PackageReleaseNotes>Updated for MonoGame 3.8.4 and net8.0</PackageReleaseNotes>
-        <PackageTags>MonoGame;Aseprite;import;processes;read;write;sprite;animation;tileset;tilemap;spritesheet;pipeline;mgcb</PackageTags>
-        <RepositoryType>git</RepositoryType>
-        <RepositoryBranch>main</RepositoryBranch>
-        <RepositoryUrl>https://github.com/AristurtleDev/monogame-aseprite</RepositoryUrl>
-        <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    </PropertyGroup>
-
-    <!-- Import the root prop last -->
-    <Import Project="$(MSBuildThisFileDirectory)..\Directory.Build.props" />
 </Project>

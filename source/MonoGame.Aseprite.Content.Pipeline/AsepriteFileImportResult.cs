@@ -4,4 +4,4 @@
 
 namespace MonoGame.Aseprite.Content.Pipeline;
 
-internal record AsepriteFileImportResult(string FilePath);
+public record AsepriteFileImportResult(string FilePath);

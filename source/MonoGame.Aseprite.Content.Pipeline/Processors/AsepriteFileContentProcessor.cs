@@ -8,7 +8,7 @@ using Microsoft.Xna.Framework.Content.Pipeline;
 namespace MonoGame.Aseprite.Content.Pipeline.Processors;
 
 [ContentProcessor(DisplayName = "Aseprite File Processor - MonoGame.Aseprite")]
-internal sealed class AsepriteFileContentProcessor : ContentProcessor<AsepriteFileImportResult, AsepriteFileProcessResult>
+public sealed class AsepriteFileContentProcessor : ContentProcessor<AsepriteFileImportResult, AsepriteFileProcessResult>
 {
     [DisplayName("Premultiply Alpha")]
     public bool PremultiplyAlpha { get; set; } = true;
